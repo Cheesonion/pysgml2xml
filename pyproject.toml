@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pysgml2xml"
+dynamic = ["version"]
+description = "Convert SGML documents to XML in pure Python, with DTD validation and omitted-tag inference"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
+authors = [{name = "Florian Feenstra"}]
+keywords = ["sgml", "xml", "dtd", "conversion", "validation", "legacy documents"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Text Processing :: Markup :: SGML",
+    "Topic :: Text Processing :: Markup :: XML",
+]
+
+[project.urls]
+Homepage = "https://github.com/Cheesonion/pysgml2xml"
+Issues = "https://github.com/Cheesonion/pysgml2xml/issues"
+
+[project.scripts]
+pysgml2xml = "pysgml2xml.core:main"
+
+[tool.setuptools]
+packages = ["pysgml2xml"]
+
+[tool.setuptools.package-data]
+pysgml2xml = ["iso8879_unicode.tsv"]
+
+[tool.setuptools.dynamic]
+version = {attr = "pysgml2xml.core.VERSION"}

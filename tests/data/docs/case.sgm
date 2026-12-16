@@ -1,0 +1,4 @@
+<!DOCTYPE REPORT PUBLIC "-//pysgml2xml//DTD Test Report//EN">
+<TITLE>Upper-case markup</TITLE>
+<SECTION ID=Upper STATUS=DRAFT><TITLE>Folded names
+<PARA>Text keeps its <EMPH STYLE=BOLD>Case</EMPH>.

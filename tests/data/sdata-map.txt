@@ -1,0 +1,2 @@
+# SDATA text<TAB>replacement
+[logo]	U+25C6

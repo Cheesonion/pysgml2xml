@@ -1,0 +1,17 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN">
+<title>
+Record ends
+</title>
+<section>
+<title>Mixed content
+<para>
+A leading record end is ignored.
+<emph>An element</emph> at the start of a line.
+Two lines
+of text.
+
+A blank line above.
+</para>
+<para>A trailing record end is ignored
+</para>
+</section>

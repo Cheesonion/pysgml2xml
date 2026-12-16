@@ -1,0 +1,18 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN" [
+<!ENTITY % ISOlat1 PUBLIC "ISO 8879:1986//ENTITIES Added Latin 1//EN">
+%ISOlat1;
+<!ENTITY % ISOnum PUBLIC "ISO 8879:1986//ENTITIES Numeric and Special Graphic//EN">
+%ISOnum;
+<!ENTITY % ISOpub PUBLIC "ISO 8879:1986//ENTITIES Publishing//EN">
+%ISOpub;
+<!ENTITY chapter SYSTEM "parts/chapter.ent">
+<!ENTITY logo SDATA "[logo]">
+<!ENTITY version CDATA "1.0 <beta>">
+]>
+<title>Entities &mdash; caf&eacute; at 20&deg;
+<section>
+<title>Character references
+<para>Decimal: &#233;, and a record end:&#RE;done.
+<para>Logo: &logo;, version: &version;.
+&chapter;
+</section>

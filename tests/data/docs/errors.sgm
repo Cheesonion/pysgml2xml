@@ -1,0 +1,12 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN">
+<title>Errors
+<para>A paragraph before any section.
+<section id=a>
+<title>Bad things
+<para>An <undeclared>element</undeclared>, an &undefined; entity,
+and a reference to <xref target=nowhere>.
+<xref>
+<list mark=x><item><para>An item
+</list>
+<section id=a status=unknown>
+<title>Duplicate ID and an invalid attribute value

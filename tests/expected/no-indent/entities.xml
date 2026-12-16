@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE report>
+<report><title>Entities — café at 20°</title><section><title>Character references</title><para>Decimal: é, and a record end:
+done.</para><para>Logo: [logo], version: 1.0 &lt;beta&gt;.</para><para>This paragraph comes from an external entity,
+with a dash — and an é.
+</para></section></report>

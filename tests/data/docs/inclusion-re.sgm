@@ -1,0 +1,20 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN">
+<title>Record ends next to included elements
+<section>
+<title>Notes
+<para>Text before a note.
+<note><para>Note one.</note>
+Text after the note.
+<para>
+<note><para>Note at the start.</note>
+Text.
+<para>Text then a note at the end
+<note><para>Note two.</note>
+
+<para>Two notes
+<note><para>A</note>
+<note><para>B</note>
+end.
+<para><emph>Element</emph>
+<note><para>C</note>
+</section>

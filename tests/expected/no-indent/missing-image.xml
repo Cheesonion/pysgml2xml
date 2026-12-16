@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE report [
+<!ENTITY lost SYSTEM "missing.png" NDATA png>
+<!NOTATION png SYSTEM "image/png">
+]>
+<report><title>An image file that does not exist</title><section><title>Unresolved data entity</title><figure><image file="lost"/><caption>The file is not there.</caption></figure></section></report>

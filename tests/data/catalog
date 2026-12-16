@@ -1,0 +1,2 @@
+-- Catalog for the pysgml2xml test suite --
+PUBLIC "-//pysgml2xml//DTD Test Report//EN" "dtd/report.dtd"

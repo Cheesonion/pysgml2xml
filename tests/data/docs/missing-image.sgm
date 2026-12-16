@@ -1,0 +1,7 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN" [
+<!ENTITY lost SYSTEM "missing.png" NDATA png>
+]>
+<title>An image file that does not exist
+<section>
+<title>Unresolved data entity
+<figure><image file=lost>The file is not there.</figure>

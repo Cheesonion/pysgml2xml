@@ -1,0 +1,9 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN">
+<title>Inclusions
+<section>
+<title>A note in a list item
+<list mark="-">
+<item><para>Item text</para>
+<note><para>This note is valid SGML because of the inclusion,
+but the XML DTD does not allow it here.</note>
+</list>

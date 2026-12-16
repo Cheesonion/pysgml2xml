@@ -1,0 +1,9 @@
+<!DOCTYPE memo [
+<!ELEMENT memo - - (to, body)>
+<!ELEMENT to   - O (#PCDATA)>
+<!ELEMENT body - O (#PCDATA)>
+]>
+<memo>
+<to>Everyone
+<body>This memo has its own DTD in the internal subset.
+</memo>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE report [
+<!ENTITY chart SYSTEM "../../data/docs/chart.png" NDATA png>
+<!NOTATION png SYSTEM "image/png">
+]>
+<!-- A document that relies on omitted tags. -->
+<report><title>Test report for pysgml2xml</title><meta><date>2026-12-15</date><author>A. Writer</author><author>B. Writer</author></meta><section id="intro" level="1"><title>Introduction</title><para>This paragraph has no end tag.
+It spans two lines, and contains <emph style="bold">bold</emph> and
+<emph>italic</emph> text.</para><para>A reference to <xref target="details"/> and a <term>a &lt; b</term> term.</para><list compact="compact" mark="*"><item><para>First item</para></item><item><para>Second item</para></item></list><list><item><para>This list repeats the #CURRENT mark.</para></item></list><?pi-target some data?><code>if (a &lt; b) pysgml2xml else</code><figure><image file="chart"/><caption>A chart.</caption></figure><section id="details" level="2" status="draft"><title>Details</title><para>Nested section with a &lt;raw&gt; &amp; text marked section.</para><para>Included because the draft entity is INCLUDE.</para><table><row><cell>A</cell><cell>B</cell></row><row><cell>C</cell><cell>D</cell></row></table></section></section><appendix><title>Appendix</title><para>The end tag above is empty.</para><note><para>A note, allowed anywhere by inclusion.</para></note></appendix></report>

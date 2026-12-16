@@ -1,0 +1,3 @@
+# SGML DTD identifier | XML DTD file | XML public identifier (optional)
+-//pysgml2xml//DTD Test Report//EN | dtd/report-xml.dtd | -//pysgml2xml//DTD Test Report XML//EN
+SYSTEM:report.dtd                  | dtd/report-xml.dtd

@@ -1,0 +1,46 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN" [
+<!ENTITY product "pysgml2xml">
+<!ENTITY chart SYSTEM "chart.png" NDATA png>
+<!ENTITY % draft "INCLUDE">
+]>
+<!-- A document that relies on omitted tags. -->
+<title>Test report for &product;
+<meta>
+<date>2026-12-15
+<author>A. Writer
+<author>B. Writer
+</meta>
+<section id=intro level=1>
+<title>Introduction
+<para>This paragraph has no end tag.
+It spans two lines, and contains <emph style=bold>bold</emph> and
+<emph>italic</emph> text.
+<para>A reference to <xref target=details> and a <term>a < b</term> term.
+<list compact mark="*">
+<item><para>First item
+<item><para>Second item
+</list>
+<list>
+<item><para>This list repeats the #CURRENT mark.
+</list>
+<?pi-target some data>
+<code>if (a < b) &product; else</code>
+<figure>
+<image file=chart>
+A chart.
+</figure>
+<section id=details level=2 status=draft>
+<title>Details
+<para>Nested section with a <![ CDATA [<raw> & text]]> marked section.
+<![ %draft; [<para>Included because the draft entity is INCLUDE.]]>
+<![ IGNORE [<para>This paragraph is ignored.]]>
+<table>
+<row><cell>A<cell>B
+<row><cell>C<cell>D
+</table>
+</section>
+</section>
+<appendix>
+<title>Appendix</>
+<para>The end tag above is empty.</para>
+<note><para>A note, allowed anywhere by inclusion.</note>

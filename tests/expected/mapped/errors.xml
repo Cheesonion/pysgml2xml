@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report XML//EN" "../../data/dtd/report-xml.dtd">
+<report>
+  <title>Errors
+<para>A paragraph before any section.</para></title>
+  <section id="a">
+    <title>Bad things</title>
+    <para>An <undeclared>element</undeclared>, an  entity,
+and a reference to <xref target="nowhere"/>.
+<xref/></para>
+    <list mark="x">
+      <item>
+        <para>An item</para>
+      </item>
+    </list>
+    <section id="a" status="unknown">
+      <title>Duplicate ID and an invalid attribute value</title>
+    </section>
+  </section>
+</report>

@@ -1,0 +1,43 @@
+<!-- report.dtd: a small SGML DTD for the pysgml2xml test suite.
+     It uses omitted tags, inclusions, an exclusion, an AND group,
+     declared content, #CURRENT and a marked section. -->
+
+<!ENTITY % draft  "IGNORE">
+<!ENTITY % inline "#PCDATA | emph | term | xref">
+
+<!NOTATION png SYSTEM "image/png">
+
+<!ELEMENT report   O O (title, meta?, section+, appendix*) +(note)>
+<!ELEMENT title    - O (%inline;)*>
+<!ELEMENT meta     - - (author+ & date)>
+<!ELEMENT author   - O (#PCDATA)>
+<!ELEMENT date     - O (#PCDATA)>
+<!ELEMENT section  - O (title, (para | list | figure | code | table)*, section*)>
+<!ATTLIST section  id      ID              #IMPLIED
+                   level   NUMBER          "1"
+                   status  (draft | final) final>
+<!ELEMENT appendix - O (title, para+)>
+<!ELEMENT para     - O (%inline;)*>
+<!ELEMENT emph     - - (%inline;)*>
+<!ATTLIST emph     style   (bold | italic) italic>
+<!ELEMENT term     - - CDATA>
+<!ELEMENT xref     - O EMPTY>
+<!ATTLIST xref     target  IDREF           #REQUIRED>
+<!ELEMENT list     - - (item+)>
+<!ATTLIST list     compact (compact)       #IMPLIED
+                   mark    CDATA           #CURRENT>
+<!ELEMENT item     - O (para+)>
+<!ELEMENT figure   - - (image, caption)>
+<!ELEMENT image    - O EMPTY>
+<!ATTLIST image    file    ENTITY          #REQUIRED
+                   version CDATA           #FIXED "1">
+<!ELEMENT caption  O O (#PCDATA)>
+<!ELEMENT code     - - RCDATA>
+<!ELEMENT note     - - (para+) -(note)>
+<!ELEMENT table    - - (row+)>
+<!ELEMENT row      - O (cell+)>
+<!ELEMENT cell     - O (%inline;)*>
+
+<![ %draft; [
+<!ELEMENT remark   - - (#PCDATA)>
+]]>

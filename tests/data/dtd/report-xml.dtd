@@ -1,0 +1,37 @@
+<!-- report-xml.dtd: the XML counterpart of report.dtd. XML has no
+     inclusions, so note is only allowed in sections and paragraphs. -->
+
+<!ENTITY % inline "#PCDATA | emph | term | xref">
+
+<!NOTATION png SYSTEM "image/png">
+
+<!ELEMENT report   (title, meta?, section+, appendix*)>
+<!ELEMENT title    (%inline;)*>
+<!ELEMENT meta     ((author+, date) | (date, author+))>
+<!ELEMENT author   (#PCDATA)>
+<!ELEMENT date     (#PCDATA)>
+<!ELEMENT section  (title, (para | list | figure | code | table | note)*, section*)>
+<!ATTLIST section  id      ID              #IMPLIED
+                   level   CDATA           "1"
+                   status  (draft | final) "final">
+<!ELEMENT appendix (title, (para | note)+)>
+<!ELEMENT para     (%inline; | note)*>
+<!ELEMENT emph     (%inline;)*>
+<!ATTLIST emph     style   (bold | italic) "italic">
+<!ELEMENT term     (#PCDATA)>
+<!ELEMENT xref     EMPTY>
+<!ATTLIST xref     target  IDREF           #REQUIRED>
+<!ELEMENT list     (item+)>
+<!ATTLIST list     compact (compact)       #IMPLIED
+                   mark    CDATA           #IMPLIED>
+<!ELEMENT item     (para+)>
+<!ELEMENT figure   (image, caption)>
+<!ELEMENT image    EMPTY>
+<!ATTLIST image    file    ENTITY          #REQUIRED
+                   version CDATA           #FIXED "1">
+<!ELEMENT caption  (#PCDATA)>
+<!ELEMENT code     (#PCDATA)>
+<!ELEMENT note     (para+)>
+<!ELEMENT table    (row+)>
+<!ELEMENT row      (cell+)>
+<!ELEMENT cell     (%inline;)*>

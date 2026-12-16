@@ -1,0 +1,7 @@
+<!DOCTYPE report PUBLIC "-//pysgml2xml//DTD Test Report//EN" [
+<!ENTITY photo SYSTEM "../images/photo.png" NDATA png>
+]>
+<title>Nested folder
+<section>
+<title>A figure from another folder
+<figure><image file=photo>A photo.</figure>

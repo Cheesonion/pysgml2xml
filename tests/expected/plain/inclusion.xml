@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE report>
+<report>
+  <title>Inclusions</title>
+  <section>
+    <title>A note in a list item</title>
+    <list mark="-">
+      <item>
+        <para>Item text</para>
+        <note>
+          <para>This note is valid SGML because of the inclusion,
+but the XML DTD does not allow it here.</para>
+        </note>
+      </item>
+    </list>
+  </section>
+</report>
