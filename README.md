@@ -54,7 +54,7 @@ Every omitted end tag is filled in, and `&mdash;` has become a real dash without
 - **The ISO 8879 character entity sets are built in.** All 19 sets (`ISOlat1`, `ISOnum`, `ISOpub`, `ISOtech` and the others) are recognised by their public identifiers. Their SDATA entities become real Unicode characters without any entity files. You can map your own SDATA entities to characters with a small text file.
 - **Clean XML output.** The output is UTF-8 with lower-case names (following `NAMECASE`). Comments and processing instructions are kept, and element content is indented. Mixed content is preserved exactly.
 - **A second check of the result.** You can map each SGML DTD to an XML DTD. The XML then refers to that DTD, and pysgml2xml validates it. This catches constructs that were valid in SGML but are not allowed by the XML DTD. Without a map, the XML is checked for well-formedness.
-- **Built for batches.** It converts a whole directory tree, using all CPU cores. You get a CSV report with one row per file, a summary, and a log for each file that needs attention. A 2 MB document converts in about a second.
+- **Built for batches.** It converts a whole directory tree, using all CPU cores. You get a CSV report with one row per file, a summary, and a log for each file that needs attention. On a recent Mac, using all cores, a 700 MB folder of documents and their images converted in 16 seconds.
 
 ## pysgml2xml or OpenSP?
 
@@ -68,7 +68,7 @@ OpenSP is the reference SGML parser, and for many uses it is the better choice.
 
 **Choose OpenSP if:**
 
-- **Speed matters.** On a 2.3 MB test document, OpenSP took 0.07 seconds and pysgml2xml 1.2 seconds, so OpenSP was about 15 times faster. For an archive of a few thousand files that hardly matters, because pysgml2xml uses all CPU cores. For very large volumes, or conversions that run every day, it does.
+- **Speed matters.** Per document, OpenSP is much faster: on a 2.3 MB test document, on one CPU core, OpenSP took 0.07 seconds and pysgml2xml 1.2 seconds, about 15 times as long. pysgml2xml makes up much of that by converting several files at once on all CPU cores, so for converting an archive it hardly matters. For very large volumes, or conversions that run every day, it can.
 - **Your documents use SGML features that pysgml2xml does not support** (see [Limitations](#limitations)), or you need the exact behaviour of the reference implementation.
 - **You use tools built on OpenSP**, such as OpenJade.
 - **You want to use it commercially.** OpenSP's license allows that. pysgml2xml's license does not, unless you have permission.
